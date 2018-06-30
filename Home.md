@@ -1,4 +1,4 @@
-Welcome to the Passion-Project wiki!
+# Welcome to the Passion-Project wiki!
 
 # Journal With ME App
 

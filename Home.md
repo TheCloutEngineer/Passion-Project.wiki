@@ -12,6 +12,6 @@ The purpose of this App is to prompt the user to journal on a daily bases with q
 - Syncing: Syncing will make sure your journal's up to date no matter what device you're using.
 
 # Technology 
-- HTML5,CSS3, Bootstrap And JS(React) (FRONT-END)
+- HTML5,CSS3, Bootstrap And JS(AngularJS) (FRONT-END)
 - JAVA (Back-END)
 - MYSQL (SERVER)
